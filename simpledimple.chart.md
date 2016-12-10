@@ -4,6 +4,13 @@ This is the fundamental object in simpledimple.  This wraps the entire functiona
 
 - [simpledimple.chart(svg, chartConfig, data)](#constructor)
 
+#####[Chart Configuration Properties](#section-chartconfigproperties)#####
+
+- [bounds](#axes)
+  - [x](#x)
+  - [y](#y)
+  - [width](#width)
+  - [height](#height)
 
 <a name="section-constructor"></a> 
 ### Constructor ###
