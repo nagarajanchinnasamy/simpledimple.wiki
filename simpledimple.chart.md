@@ -1,3 +1,4 @@
+This is the fundamental object in simpledimple.  This wraps the entire functionality of dimple.js library and offers hooks to plug in extensions.
 
 #####[Constructor](#section-constructor)#####
 
