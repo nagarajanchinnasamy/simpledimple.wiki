@@ -26,8 +26,8 @@ Example:
     });
 
 
-
-#####[Chart Configuration Properties](#section-chartconfigproperties)#####
+<a name="section-chartconfigproperties"></a> 
+### Chart Configuration Properties ###
 
 - [bounds](#axes)
   - [x](#x)
