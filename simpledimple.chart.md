@@ -13,7 +13,7 @@
 
 - *chartConfig (Required)*: The (typically but not necessarily externalized) configuration that details the properties of the chart to be rendered.  
 
-- *data (Required)*: The data on which this chart will be based.  The object passed will be assigned to the [data property](#data). This must be a flat JSON table in which the rows are consistent and each field is a simple type.  It does not currently support nested objects.  The best way to get data in this format is using the [d3 data request methods](/mbostock/d3/wiki/Requests#convenience-methods).  
+- *data (Required)*: The data on which this chart will be based.  The object passed will be assigned to the [data property](#data). This must be a flat JSON table in which the rows are consistent and each field is a simple type.  It does not currently support nested objects.  The best way to get data in this format is using the [d3 data request methods](/d3/d3-3.x-api-reference/blob/master/Requests.md).  
 
 Example:
 
@@ -21,7 +21,7 @@ Example:
     d3.json("MyAwesomeDataSource.json", function (data) {
         // Get the chart configuration from external location
         d3.json("chartconfig/advanced_animated_multiple_pie_bubbles.json", function(chartConfig) {
-            // Add an svg object to the body element
+            // Add an svg object to the element to contain the chart
             var svg = dimple.newSvg("#chartContainer", 590, 400);
             // Create a new chart object based on this svg, chart configuration and  data
             var myChart = new simpledimple.chart(svg, chartConfig, data);
