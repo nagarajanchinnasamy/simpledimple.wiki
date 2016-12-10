@@ -21,7 +21,7 @@ Example:
     d3.json("MyAwesomeDataSource.json", function (data) {
         // Get the chart configuration from external location
         d3.json("chartconfig/advanced_animated_multiple_pie_bubbles.json", function(chartConfig) {
-            // Add an svg object to the element to contain the chart
+            // Add an svg object to the element that is to contain the chart
             var svg = dimple.newSvg("#chartContainer", 590, 400);
             // Create a new chart object based on this svg, chart configuration and  data
             var myChart = new simpledimple.chart(svg, chartConfig, data);
