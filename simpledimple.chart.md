@@ -1,17 +1,5 @@
 This is the fundamental object in simpledimple.  This wraps the entire functionality of dimple.js library and offers hooks to plug in extensions.
 
-#####[Constructor](#section-constructor)#####
-
-- [simpledimple.chart(svg, chartConfig, data)](#constructor)
-
-#####[Chart Configuration Properties](#section-chartconfigproperties)#####
-
-- [bounds](#axes)
-  - [x](#x)
-  - [y](#y)
-  - [width](#width)
-  - [height](#height)
-
 <a name="section-constructor"></a> 
 ### Constructor ###
 
@@ -36,3 +24,14 @@ Example:
             myChart.draw();
         });
     });
+
+
+
+#####[Chart Configuration Properties](#section-chartconfigproperties)#####
+
+- [bounds](#axes)
+  - [x](#x)
+  - [y](#y)
+  - [width](#width)
+  - [height](#height)
+
