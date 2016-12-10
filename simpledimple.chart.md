@@ -3,7 +3,8 @@ This is the fundamental object in simpledimple.  This wraps the entire functiona
 <a name="section-constructor"></a> 
 ### Constructor ###
 
-<a name="constructor"></a>**simpledimple.chart(svg, chartConfig, data)** [ [code]](/PMSI-AlignAlytics/dimple/blob/master/src/objects/chart/begin.js) - Initialise the chart with svg where the chart needs to be rendered, configuration of the chart to be rendered and the data on which the chart will be baed.
+<a name="constructor"></a>**simpledimple.chart(svg, chartConfig, data)**
+- Initialise the chart with svg where the chart needs to be rendered, configuration of the chart to be rendered and the data on which the chart will be baed.
 
 - *svg (Required)*: The [svg](/mbostock/d3/wiki/SVG) in which to render.  The object passed will be assigned to the [svg property](#svg) and used to render the chart.
 
