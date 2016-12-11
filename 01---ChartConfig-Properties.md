@@ -106,7 +106,7 @@
 <a name="section-properties"></a>
 ### Properties ###
 
-<a name="afterDraw"></a>**afterDraw(simpledimple)** - This is an extension to dimple. Not a native property in dimple. A callback function invoked after the chart is drawn. It argument named simpledimple is passed a simpledimple.chart object instance. 
+<a name="afterDraw"></a>**afterDraw(simpledimple)** - This is an extension to dimple. Not a native property in dimple. A callback function invoked after the chart is drawn. It argument named simpledimple is passed a simpledimple.chart object instance. For an example, please refer to [Advanced Bar Labels chart configuration](/nagarajanchinnasamy/simpledimple/blob/master/examples/chartconfig/advanced_bar_labels.json).
 
 Example:
 
