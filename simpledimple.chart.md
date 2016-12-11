@@ -34,7 +34,7 @@ Example:
   - [y]()
   - [width]()
   - [height]()
-- [axes]
+- [axes](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#axes)
   - [position]()
   - [categoryFields]()
   - [measure]()
