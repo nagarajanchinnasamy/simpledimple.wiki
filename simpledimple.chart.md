@@ -66,7 +66,7 @@ Example:
   - [orderRules](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.axis#addOrderRule)
     - [ordering](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.axis#addOrderRule)
     - [desc](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.axis#addOrderRule) 
-- [Legends](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#legends)
+- [legends](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#legends)
   - [series](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.legend#series)
   - [x](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.legend#x)
   - [y](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.legend#y)
@@ -75,7 +75,7 @@ Example:
   - [horizontalAlign](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.legend#horizontalAlign)
   - [fontSize](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.legend#fontSize)
   - [fontFamily](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.legend#fontFamily)
-- [Series](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#series)
+- [series](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#series)
   - [categoryFields](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.series#categoryFields)
   - [plot](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.series#plotFunction)
   - [axes](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#addSeries)
@@ -103,5 +103,15 @@ Example:
   - [eventHandlers](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.series#addEventHandler)
     - [event](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.series#addEventHandler)
     - [handler](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.series#addEventHandler)
+- [storyboard](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#series)
+  - [categoryFields](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#categoryFields)
+  - [autoplay](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#autoplay)
+  - [frameDuration](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#frameDuration)
+  - [onTick](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#onTick)
+  - [storyLabel](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#storyLabel)
+  - [orderRules](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#addOrderRule)
+    - [ordering](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#addOrderRule)
+    - [desc](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#addOrderRule)
+
 
 
