@@ -1,3 +1,6 @@
+#####[Properties](#section-properties)#####
+
+- [afterDraw](#afterDraw)
 - [assignedColors](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#assignColor)
   - [tag](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#assignColor)
   - [fill](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#assignColor)
@@ -99,3 +102,41 @@
   - [orderRules](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#addOrderRule)
     - [ordering](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#addOrderRule)
     - [desc](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.storyboard#addOrderRule)
+
+<a name="section-properties"></a>
+### Properties ###
+
+<a name="afterDraw"></a>**afterDraw(simpledimple)** - This is an extension to dimple. Not a native property in dimple. A callback function invoked after the chart is drawn. It argument named simpledimple is passed a simpledimple.chart object instance. 
+
+Example:
+
+	{
+		"afterDraw":
+			"var chart = simpledimple._chart, " +
+			    "userData = simpledimple.userData, " +
+			    "svg = chart.svg; " +
+			    "var x = chart.axes[0], y = chart.axes[1], s = chart.series[0]; " +
+			    "var xLabel =  userData.xLabel, yLabel = userData.yLabel; " +
+			"// Remove the axis titles here " +
+			"x.titleShape.remove(); " +
+			"y.titleShape.remove(); " +
+			"// Remove the leading numbers from the x axis text " +
+			"x.shapes.selectAll(\"text\").text(function (d) { " +
+				" return (d === \"\" ? \"\" : data[parseInt(d)].label); " +
+			"}); " +
+			"// Remove the padding elements entirely " +
+			"svg.selectAll(\".dimple-pad\").remove(); " +
+			"// Change the measure name and the category names for the tooltips\n" +
+			"s.y.measure = yLabel;" +
+			"s.x.categoryFields = [xLabel];" +
+			"// Remove the category fields from the series, to remove from  the tooltips\n" +
+			"s.categoryFields = [];" +
+			"s.shapes.each(function (d) {" +
+				"// Get the index from the original data\n" +
+				"var j = parseInt(d.xField[0]);" +
+				"// Remove the unwanted x label prefixes from the shapes for the tooltips\n" +
+				"d.xField[0] = data[j].label;" +
+				"// Change the values back to negatives where necessary for tooltips\n" +
+				"d.height = data[j].value;" +
+			"});"
+	}
