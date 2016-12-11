@@ -7,7 +7,7 @@ This is the fundamental object in simpledimple.  This wraps the entire functiona
 
 - *svg (Required)*: The [svg](/mbostock/d3/wiki/SVG) in which to render.  The object passed will be assigned to the [svg property](#svg) and used to render the chart.
 
-- *[chartConfig (Required)](/nagarajanchinnasamy/simpledimple/wiki/)*: The (typically but not necessarily externalized) configuration that details the properties of the chart to be rendered. See *[ChartConfig Properties](/nagarajanchinnasamy/simpledimple/wiki/).   
+- *[chartConfig (Required)](/nagarajanchinnasamy/simpledimple/wiki/)*: The (typically but not necessarily externalized) configuration that details the properties of the chart to be rendered. See *[ChartConfig Properties](/nagarajanchinnasamy/simpledimple/wiki/)*.   
 
 - *data (Required)*: The data on which this chart will be based.  The object passed will be assigned to the [data property](#data). This must be a flat JSON table in which the rows are consistent and each field is a simple type.  It does not currently support nested objects.  The best way to get data in this format is using the [d3 data request methods](/d3/d3-3.x-api-reference/blob/master/Requests.md).  
 
