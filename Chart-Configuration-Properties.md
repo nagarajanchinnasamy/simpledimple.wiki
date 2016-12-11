@@ -1,5 +1,3 @@
-<a name="section-chartconfigproperties"></a> 
-### Chart Configuration Properties ###
 
 - [bounds](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#setBounds)
   - [x](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#setBounds)
