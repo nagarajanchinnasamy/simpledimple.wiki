@@ -5,7 +5,7 @@ This is the fundamental object in simpledimple.  This wraps the entire functiona
 
 <a name="constructor"></a>**simpledimple.chart(svg, chartConfig, data)** - Initialise the chart with svg where the chart needs to be rendered, configuration of the chart to be rendered and the data on which the chart will be based.
 
-- *svg (Required)*: The [svg](/mbostock/d3/wiki/SVG) in which to render.  The object passed will be assigned to the [svg property](#svg) and used to render the chart.
+- *svg (Required)*: The [svg](/mbostock/d3/wiki/SVG) in which to render.
 
 - *[chartConfig (Required)](/nagarajanchinnasamy/simpledimple/wiki/)*: The (typically but not necessarily externalized) configuration that details the properties of the chart to be rendered. See *[ChartConfig Properties](/nagarajanchinnasamy/simpledimple/wiki/)*.   
 
