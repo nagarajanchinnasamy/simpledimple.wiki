@@ -106,7 +106,7 @@
 <a name="section-properties"></a>
 ### Properties ###
 
-<a name="afterDraw"></a>**afterDraw(simpledimple)** - This is an extension to dimple. Not a native property in dimple. A callback function invoked after the chart is drawn. It's argument named *simpledimple* is passed a *[simpledimple.chart](00---simpledimple.chart)* object instance. For an example, please refer to [Advanced Waterfall Chart Configuration](/nagarajanchinnasamy/simpledimple/blob/master/examples/chartconfig/advanced_waterfall.json).
+<a name="afterDraw"></a>**afterDraw(simpledimple)** - This is an extension to dimple. Not a native property in dimple. This is a callback function invoked after the chart is drawn. It's argument named *simpledimple* is passed a *[simpledimple.chart](00---simpledimple.chart)* object instance. For an example, please refer to [Advanced Waterfall Chart Configuration](/nagarajanchinnasamy/simpledimple/blob/master/examples/chartconfig/advanced_waterfall.json).
 
 Example:
 
