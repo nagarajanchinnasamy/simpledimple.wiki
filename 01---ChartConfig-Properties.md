@@ -1,4 +1,4 @@
-#####[Properties](#section-properties)#####
+## ChartConfig Properties
 
 - [afterDraw](#afterDraw)
 - [assignedColors](https://github.com/PMSI-AlignAlytics/dimple/wiki/dimple.chart#assignColor)
